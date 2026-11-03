@@ -22,6 +22,8 @@
   docker exec ipfs ipfs add -w /home/misc/grid-HD.mp4                | tee -a "$LOG"
   docker exec ipfs ipfs add -w /home/misc/grid.png                   | tee -a "$LOG"
   docker exec ipfs ipfs add -w /home/misc/mirror-piece-square.jpg    | tee -a "$LOG"
+  docker exec ipfs ipfs add -w /home/misc/Feed.jpg                   | tee -a "$LOG"
+  docker exec ipfs ipfs add -w /home/misc/Feed.mp4                   | tee -a "$LOG"
 
   for f in ./clickmine/*; do
     docker exec ipfs ipfs add -w "/home/clickmine/$(basename "$f")" | tee -a "$LOG"
