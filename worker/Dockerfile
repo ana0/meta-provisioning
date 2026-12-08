@@ -1,4 +1,4 @@
-FROM node:18-slim
+FROM node:22-slim
 
 ARG GIT_COMMIT
 
@@ -21,7 +21,9 @@ WORKDIR /usr/src/app
 # Prepare variables
 # COPY .env .
 
-RUN npm install \
+# npm ci installs exactly what package-lock.json pins (what was tested),
+# the same way the api image does.
+RUN npm ci \
       && npm run build
 
 # Remove unneeded dependencies
