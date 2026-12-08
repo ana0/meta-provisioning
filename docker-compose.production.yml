@@ -9,7 +9,7 @@ services:
       context: .
       dockerfile: api/Dockerfile
       args:
-        - GIT_COMMIT=b2690d9
+        - GIT_COMMIT=0f765c6
     container_name: api
     ports:
       - "8088:8088"
@@ -36,7 +36,7 @@ services:
       context: .
       dockerfile: worker/Dockerfile
       args:
-        - GIT_COMMIT=6d2cd52
+        - GIT_COMMIT=0f765c6
     container_name: worker
     depends_on: 
       - db
