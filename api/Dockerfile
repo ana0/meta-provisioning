@@ -21,10 +21,9 @@ WORKDIR /usr/src/app
 # Prepare variables
 # COPY .env .
 
-#RUN rm package-lock.json
-
-RUN npm update -g npm
-
+# Use the npm bundled with the Node image: upgrading it here made builds
+# depend on whatever npm was newest (npm 12 rejects git dependencies).
+# npm ci installs exactly what package-lock.json pins (what was tested).
 RUN npm ci --verbose \
        && npm run build
 
