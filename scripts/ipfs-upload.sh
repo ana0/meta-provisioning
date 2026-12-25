@@ -5,6 +5,7 @@
   docker exec ipfs ipfs add -r /home/images       | tee -a "$LOG"
   docker exec ipfs ipfs add -r /home/metadata     | tee -a "$LOG"
   docker exec ipfs ipfs add -r /home/promptbaby   | tee -a "$LOG"
+  docker exec ipfs ipfs add -r /home/ScreenRule   | tee -a "$LOG"
 
   docker exec ipfs ipfs add -w /home/misc/off-contract.json          | tee -a "$LOG"
   docker exec ipfs ipfs add -w /home/misc/off.png                    | tee -a "$LOG"

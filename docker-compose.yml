@@ -24,6 +24,7 @@ services:
         - ./clickmine:/home/clickmine
         - ./misc:/home/misc
         - ./promptbaby:/home/promptbaby
+        - ./ScreenRule:/home/ScreenRule
 
 
   redis:
